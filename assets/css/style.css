@@ -34,10 +34,15 @@ em{font-style:normal;color:var(--blue)}
 .text-link{display:inline-flex;gap:15px;align-items:center;min-height:48px;font-size:18px;font-weight:700;line-height:1.5}
 .skip-link{position:fixed;z-index:50;left:15px;top:15px;transform:translateY(-180%);background:var(--ink);color:#fff;padding:14px 20px}
 .skip-link:focus{transform:none}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+.back-home{padding-top:22px}
+.back-home+.prose{padding-top:28px}
+.desktop-nav a[aria-current=page]{text-decoration:underline;text-decoration-thickness:2px}
 .site-header{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 3px 12px #102b4e0a;max-height:100svh;overflow-y:auto}
 .header-inner{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 14px;align-items:center;min-height:100px;padding-block:14px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto;min-width:0}
-.brand>span{min-width:0}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto;min-width:0}
+.brand-church{display:flex;flex:none}
+.brand-home{min-width:0;text-decoration:none}
 .brand-logo{width:56px;height:56px;flex:0 0 56px;object-fit:contain}
 .brand-name{display:block;font-size:26px;line-height:1.1;font-weight:800;letter-spacing:-1.2px;white-space:nowrap}
 .brand-sub{display:block;font-size:16px;margin-top:5px;line-height:1.3}
@@ -207,13 +212,17 @@ em{font-style:normal;color:var(--blue)}
 .business-grid{display:grid;align-items:center;gap:30px}
 .business h2+p{margin-top:25px;max-width:600px;font-size:22px;color:var(--muted)}
 .business-contact>p{font-size:18px;margin-top:20px;overflow-wrap:anywhere}
+.church{border-top:1px solid var(--line)}
+.church-logo-link{display:block;width:96px;margin-bottom:22px}
+.church-logo{width:96px;height:96px;object-fit:contain}
 .updates{background:var(--surface);padding:50px 0}
 .updates-grid{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px 40px}
 .updates h2{font-size:36px}
 .updates h2+p{font-size:20px;color:var(--muted);max-width:600px;margin-top:22px}
 .site-footer{background:var(--ink);color:#fff;padding:42px 0 135px}
 .footer-top{display:flex;flex-wrap:wrap;align-items:center;gap:25px 36px;padding-bottom:30px;border-bottom:1px solid #496480}
-.footer-brand{display:inline-flex;align-items:center;gap:14px;text-decoration:none}
+.footer-brand{display:inline-flex;align-items:center;gap:14px}
+.footer-name{text-decoration:none}
 .footer-logo{width:64px;height:64px;flex:0 0 64px;object-fit:contain;background:#fff;padding:5px;border-radius:6px}
 .footer-name{font-size:28px;font-weight:800;letter-spacing:-1.1px;line-height:1.1}
 .footer-name>span{display:block;font-size:16px;line-height:1.4;letter-spacing:0;color:var(--sky);margin-top:5px}
@@ -382,4 +391,11 @@ em{font-style:normal;color:var(--blue)}
   .ach-bar h2{font-size:17px}
   .ach-newtab{font-size:15px}
   .ach-frame{padding-bottom:env(safe-area-inset-bottom)}
+}
+@media(min-width:1000px) and (max-width:1239px){
+  .header-inner{gap:12px}
+  .header-inner .brand-logo{width:48px;height:48px;flex-basis:48px}
+  .header-inner .brand-name{font-size:22px;letter-spacing:-.8px}
+  .desktop-nav{font-size:16px;gap:13px}
+  .header-give{font-size:15px;gap:8px;padding:10px 12px}
 }

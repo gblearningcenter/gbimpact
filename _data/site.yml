@@ -7,6 +7,10 @@ ach_url: https://greaterbaltimorechurch.churchcenter.com/giving/to/greater-impac
 campaign_goal_text: "$1 million over two years"
 campaign_goal_amount: "$1 million"
 campaign_recipient: "Greater Baltimore Church"
+# Church website: linked from the header and footer logo, the church-support section, and the footer.
+church_url: https://www.greaterbaltimorechurch.org/
+# The Learning Center's own website: linked from the programs section and the footer.
+center_url: https://gblearningcenter.org/
 
 # Givebutter hosts both giving and campaign updates; no local signup form is needed.
 # Optional welcome video: YouTube ID only. Empty shows the photo or its placeholder.
